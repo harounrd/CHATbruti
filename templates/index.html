@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat'bruti - Your Expressive Chat Buddy</title>
+  <meta name="description" content="Chat'bruti is a fun, animated chat interface with an expressive mascot that reacts to your emotions!">
+  <link rel="stylesheet" href="./static/style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Header with Mascot -->
+    <header class="header">
+      <h1 class="title">Chat'bruti</h1>
+      
+      <!-- Mascot -->
+      <div id="mascot" class="mascot mascot-float">
+        <div class="face mascot-breathe">
+          <!-- Face Highlight -->
+          <div class="face-highlight"></div>
+          
+          <!-- Eyebrows -->
+          <div class="eyebrows-container">
+            <div class="eyebrow left eyebrow-idle"></div>
+            <div class="eyebrow right eyebrow-idle"></div>
+          </div>
+          
+          <!-- Eyes Container -->
+          <div class="eyes-container">
+            <!-- Left Eye -->
+            <div class="eye">
+              <div class="eyelid eyelid-blink"></div>
+              <div class="pupil pupil-move">
+                <div class="eye-shine"></div>
+              </div>
+            </div>
+            <!-- Right Eye -->
+            <div class="eye">
+              <div class="eyelid eyelid-blink" style="animation-delay: 0.05s;"></div>
+              <div class="pupil pupil-move" style="animation-delay: 0.2s;">
+                <div class="eye-shine"></div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Cheeks -->
+          <div class="cheeks-container">
+            <div class="cheek cheek-idle"></div>
+            <div class="cheek cheek-idle" style="animation-delay: 0.3s;"></div>
+          </div>
+          
+          <!-- Mouth -->
+          <div class="mouth-container">
+            <div class="mouth mouth-idle">
+              <div class="mouth-interior"></div>
+              <div class="tongue"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Chat Container -->
+    <div class="chat-wrapper">
+      <div id="chatContainer" class="chat-container"></div>
+      
+      <!-- Input -->
+      <div class="input-container">
+        <input type="text" id="userInput" placeholder="Type a message..." autocomplete="off">
+        <button id="sendBtn" disabled>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Emotion indicator -->
+    <div class="emotion-indicator">
+      Current mood: <span id="currentMood">neutral</span>
+    </div>
+  </div>
+
+  <script src="./JS/script.js"></script>
+</body>
+</html>
